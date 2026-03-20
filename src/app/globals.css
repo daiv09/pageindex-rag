@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --background: #030712;
+  /* Deepest Indigo/Black */
+}
+
+body {
+  background-color: var(--background);
+  color: #f3f4f6;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Glassmorphism */
+.glass-card {
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Smooth Scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Markdown Polish */
+.prose-minimal h2 {
+  @apply text-blue-400 text-lg font-semibold mt-4 mb-2;
+}
+
+.prose-minimal p {
+  @apply text-slate-300 mb-3 leading-relaxed;
+}
+
+.prose-minimal code {
+  @apply bg-blue-500/10 text-blue-300 px-1.5 py-0.5 rounded font-mono text-sm;
+}
+
+.prose-minimal ul {
+  @apply list-disc ml-5 space-y-1 text-slate-300;
+} 
